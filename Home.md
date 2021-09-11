@@ -1,4 +1,4 @@
-Welcome to the togodx-server wiki!
+Welcome to the TogoDX server wiki!
 
 ## 開発メモ
 
@@ -7,3 +7,8 @@ Welcome to the togodx-server wiki!
 * [[v0.3]] 2021-09-03
 * [[v0.4]] 2021-09-10
 
+## 関連リソース
+
+* [production](http://togodx-production.s3-website-ap-northeast-1.amazonaws.com/)
+* [dev-production](http://togodx-dev-production.s3-website-ap-northeast-1.amazonaws.com/)
+* [dev-dev](http://togodx-dev-dev.s3-website-ap-northeast-1.amazonaws.com/)
