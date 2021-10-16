@@ -15,6 +15,12 @@ Welcome to the TogoDX server wiki!
 
 * [公開環境](https://togodx.dbcls.jp/human/)
 * [テスト環境](http://ep.dbcls.jp/togodx-server/build/)
-* [production](http://togodx-production.s3-website-ap-northeast-1.amazonaws.com/)
-* [dev-production](http://togodx-dev-production.s3-website-ap-northeast-1.amazonaws.com/)
-* [dev-dev](http://togodx-dev-dev.s3-website-ap-northeast-1.amazonaws.com/)
+* [開発環境](http://togodx-dx-server-dev.s3-website-ap-northeast-1.amazonaws.com/)
+  * [togodx-config-human](https://github.com/togodx/togodx-config-human)の`develop`ブランチで[togodx-app](https://github.com/togodx/togodx-app)の`develop`ブランチを自動デプロイ
+  * config や app (UI) をいじった場合、まずここで確認して、問題なければ以下の手順で本番環境に反映されます
+    * app で develop -> main へのPR作ってマージしてリリースする (optional)
+    * actions の Deployment: dx-server (https://github.com/togodx/togodx-config-human/actions/workflows/deploy.dx-server.yaml) を実行する
+    * バックエンドはep6.dbcls.jp/human(TogoDX-server公開版)
+* 旧[production](http://togodx-production.s3-website-ap-northeast-1.amazonaws.com/)
+* 旧[dev-production](http://togodx-dev-production.s3-website-ap-northeast-1.amazonaws.com/)
+* 旧[dev-dev](http://togodx-dev-dev.s3-website-ap-northeast-1.amazonaws.com/)
